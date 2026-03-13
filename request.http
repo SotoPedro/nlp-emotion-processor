@@ -1,0 +1,8 @@
+#POST
+POST http://127.0.0.1:8000/api/v1/analyze
+content-type: application/json
+
+{
+    "text": "I hate the new API process to register a new service in the platform",
+    "area": "infrastructure"
+}
